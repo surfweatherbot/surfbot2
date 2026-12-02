@@ -1,122 +1,122 @@
 window.SURF_DATA = {
   "12 AM": {
-    "energi": "769",
-    "periode": "7",
+    "energi": "694",
+    "periode": "8",
     "is_good": true
   },
   "1 AM": {
-    "energi": "870",
-    "periode": "7",
-    "is_good": true
-  },
-  "2 AM": {
-    "energi": "939",
-    "periode": "8",
-    "is_good": true
-  },
-  "3 AM": {
-    "energi": "989",
-    "periode": "8",
-    "is_good": true
-  },
-  "4 AM": {
-    "energi": "1014",
-    "periode": "8",
-    "is_good": true
-  },
-  "5 AM": {
-    "energi": "950",
-    "periode": "8",
-    "is_good": true
-  },
-  "6 AM": {
-    "energi": "864",
-    "periode": "8",
-    "is_good": true
-  },
-  "7 AM": {
-    "energi": "804",
-    "periode": "8",
-    "is_good": true
-  },
-  "8 AM": {
-    "energi": "689",
-    "periode": "8",
-    "is_good": true
-  },
-  "9 AM": {
-    "energi": "654",
-    "periode": "8",
-    "is_good": true
-  },
-  "10 AM": {
-    "energi": "557",
-    "periode": "7",
-    "is_good": true
-  },
-  "11 AM": {
-    "energi": "557",
-    "periode": "7",
-    "is_good": true
-  },
-  "12 PM": {
-    "energi": "542",
-    "periode": "7",
-    "is_good": true
-  },
-  "1 PM": {
-    "energi": "527",
-    "periode": "7",
-    "is_good": true
-  },
-  "2 PM": {
-    "energi": "542",
-    "periode": "7",
-    "is_good": true
-  },
-  "3 PM": {
-    "energi": "574",
-    "periode": "7",
-    "is_good": true
-  },
-  "4 PM": {
-    "energi": "639",
-    "periode": "7",
-    "is_good": true
-  },
-  "5 PM": {
-    "energi": "657",
-    "periode": "7",
-    "is_good": true
-  },
-  "6 PM": {
-    "energi": "675",
-    "periode": "7",
-    "is_good": true
-  },
-  "7 PM": {
-    "energi": "746",
-    "periode": "8",
-    "is_good": true
-  },
-  "8 PM": {
     "energi": "766",
     "periode": "8",
     "is_good": true
   },
-  "9 PM": {
-    "energi": "810",
+  "2 AM": {
+    "energi": "890",
     "periode": "8",
+    "is_good": true
+  },
+  "3 AM": {
+    "energi": "1096",
+    "periode": "8",
+    "is_good": true
+  },
+  "4 AM": {
+    "energi": "1256",
+    "periode": "8",
+    "is_good": true
+  },
+  "5 AM": {
+    "energi": "1318",
+    "periode": "8",
+    "is_good": true
+  },
+  "6 AM": {
+    "energi": "1350",
+    "periode": "8",
+    "is_good": true
+  },
+  "7 AM": {
+    "energi": "1333",
+    "periode": "9",
+    "is_good": true
+  },
+  "8 AM": {
+    "energi": "1178",
+    "periode": "9",
+    "is_good": true
+  },
+  "9 AM": {
+    "energi": "1036",
+    "periode": "9",
+    "is_good": true
+  },
+  "10 AM": {
+    "energi": "868",
+    "periode": "9",
+    "is_good": true
+  },
+  "11 AM": {
+    "energi": "767",
+    "periode": "9",
+    "is_good": true
+  },
+  "12 PM": {
+    "energi": "623",
+    "periode": "9",
+    "is_good": true
+  },
+  "1 PM": {
+    "energi": "505",
+    "periode": "9",
+    "is_good": true
+  },
+  "2 PM": {
+    "energi": "460",
+    "periode": "9",
+    "is_good": true
+  },
+  "3 PM": {
+    "energi": "418",
+    "periode": "9",
+    "is_good": true
+  },
+  "4 PM": {
+    "energi": "314",
+    "periode": "9",
+    "is_good": true
+  },
+  "5 PM": {
+    "energi": "314",
+    "periode": "9",
+    "is_good": true
+  },
+  "6 PM": {
+    "energi": "202",
+    "periode": "9",
+    "is_good": true
+  },
+  "7 PM": {
+    "energi": "202",
+    "periode": "9",
+    "is_good": true
+  },
+  "8 PM": {
+    "energi": "197",
+    "periode": "9",
+    "is_good": true
+  },
+  "9 PM": {
+    "energi": "172",
+    "periode": "9",
     "is_good": true
   },
   "10 PM": {
-    "energi": "913",
-    "periode": "8",
+    "energi": "168",
+    "periode": "9",
     "is_good": true
   },
   "11 PM": {
-    "energi": "913",
-    "periode": "8",
+    "energi": "123",
+    "periode": "9",
     "is_good": true
   }
 };
