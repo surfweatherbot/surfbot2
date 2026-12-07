@@ -5,10 +5,10 @@ window.SURF_LONGTERM_DATA = [
     "dag_header": "TIRSDAG 08",
     "tidspunkt": "AM",
     "periode": "6",
-    "energi": "124",
+    "energi": "6",
     "periode_num": 6.0,
-    "energi_num": 124.0,
-    "is_good": true
+    "energi_num": 6.0,
+    "is_good": false
   },
   {
     "tidslabel": "08.12.2026 PM",
@@ -16,9 +16,9 @@ window.SURF_LONGTERM_DATA = [
     "dag_header": "TIRSDAG 08",
     "tidspunkt": "PM",
     "periode": "6",
-    "energi": "69",
+    "energi": "5",
     "periode_num": 6.0,
-    "energi_num": 69.0,
+    "energi_num": 5.0,
     "is_good": false
   },
   {
@@ -26,10 +26,10 @@ window.SURF_LONGTERM_DATA = [
     "dato_str": "08.12.2026",
     "dag_header": "TIRSDAG 08",
     "tidspunkt": "NATT",
-    "periode": "6",
-    "energi": "22",
-    "periode_num": 6.0,
-    "energi_num": 22.0,
+    "periode": "4",
+    "energi": "13",
+    "periode_num": 4.0,
+    "energi_num": 13.0,
     "is_good": false
   },
   {
@@ -38,9 +38,9 @@ window.SURF_LONGTERM_DATA = [
     "dag_header": "ONSDAG 09",
     "tidspunkt": "AM",
     "periode": "6",
-    "energi": "6",
+    "energi": "0",
     "periode_num": 6.0,
-    "energi_num": 6.0,
+    "energi_num": 0.0,
     "is_good": false
   },
   {
@@ -48,9 +48,9 @@ window.SURF_LONGTERM_DATA = [
     "dato_str": "09.12.2026",
     "dag_header": "ONSDAG 09",
     "tidspunkt": "PM",
-    "periode": "6",
+    "periode": "5",
     "energi": "4",
-    "periode_num": 6.0,
+    "periode_num": 5.0,
     "energi_num": 4.0,
     "is_good": false
   },
@@ -59,6 +59,39 @@ window.SURF_LONGTERM_DATA = [
     "dato_str": "09.12.2026",
     "dag_header": "ONSDAG 09",
     "tidspunkt": "NATT",
+    "periode": "4",
+    "energi": "31",
+    "periode_num": 4.0,
+    "energi_num": 31.0,
+    "is_good": false
+  },
+  {
+    "tidslabel": "10.12.2026 AM",
+    "dato_str": "10.12.2026",
+    "dag_header": "TORSDAG 10",
+    "tidspunkt": "AM",
+    "periode": "6",
+    "energi": "13",
+    "periode_num": 6.0,
+    "energi_num": 13.0,
+    "is_good": false
+  },
+  {
+    "tidslabel": "10.12.2026 PM",
+    "dato_str": "10.12.2026",
+    "dag_header": "TORSDAG 10",
+    "tidspunkt": "PM",
+    "periode": "5",
+    "energi": "2",
+    "periode_num": 5.0,
+    "energi_num": 2.0,
+    "is_good": false
+  },
+  {
+    "tidslabel": "10.12.2026 NATT",
+    "dato_str": "10.12.2026",
+    "dag_header": "TORSDAG 10",
+    "tidspunkt": "NATT",
     "periode": "6",
     "energi": "1",
     "periode_num": 6.0,
@@ -66,9 +99,9 @@ window.SURF_LONGTERM_DATA = [
     "is_good": false
   },
   {
-    "tidslabel": "10.12.2026 AM",
-    "dato_str": "10.12.2026",
-    "dag_header": "TORSDAG 10",
+    "tidslabel": "11.12.2026 AM",
+    "dato_str": "11.12.2026",
+    "dag_header": "FREDAG 11",
     "tidspunkt": "AM",
     "periode": "5",
     "energi": "1",
@@ -77,47 +110,14 @@ window.SURF_LONGTERM_DATA = [
     "is_good": false
   },
   {
-    "tidslabel": "10.12.2026 PM",
-    "dato_str": "10.12.2026",
-    "dag_header": "TORSDAG 10",
-    "tidspunkt": "PM",
-    "periode": "6",
-    "energi": "6",
-    "periode_num": 6.0,
-    "energi_num": 6.0,
-    "is_good": false
-  },
-  {
-    "tidslabel": "10.12.2026 NATT",
-    "dato_str": "10.12.2026",
-    "dag_header": "TORSDAG 10",
-    "tidspunkt": "NATT",
-    "periode": "7",
-    "energi": "22",
-    "periode_num": 7.0,
-    "energi_num": 22.0,
-    "is_good": false
-  },
-  {
-    "tidslabel": "11.12.2026 AM",
-    "dato_str": "11.12.2026",
-    "dag_header": "FREDAG 11",
-    "tidspunkt": "AM",
-    "periode": "6",
-    "energi": "18",
-    "periode_num": 6.0,
-    "energi_num": 18.0,
-    "is_good": false
-  },
-  {
     "tidslabel": "11.12.2026 PM",
     "dato_str": "11.12.2026",
     "dag_header": "FREDAG 11",
     "tidspunkt": "PM",
     "periode": "6",
-    "energi": "9",
+    "energi": "0",
     "periode_num": 6.0,
-    "energi_num": 9.0,
+    "energi_num": 0.0,
     "is_good": false
   },
   {
@@ -126,9 +126,9 @@ window.SURF_LONGTERM_DATA = [
     "dag_header": "FREDAG 11",
     "tidspunkt": "NATT",
     "periode": "6",
-    "energi": "4",
+    "energi": "0",
     "periode_num": 6.0,
-    "energi_num": 4.0,
+    "energi_num": 0.0,
     "is_good": false
   },
   {
@@ -136,9 +136,9 @@ window.SURF_LONGTERM_DATA = [
     "dato_str": "12.12.2026",
     "dag_header": "LØRDAG 12",
     "tidspunkt": "AM",
-    "periode": "6",
+    "periode": "5",
     "energi": "0",
-    "periode_num": 6.0,
+    "periode_num": 5.0,
     "energi_num": 0.0,
     "is_good": false
   },
@@ -191,9 +191,9 @@ window.SURF_LONGTERM_DATA = [
     "dato_str": "13.12.2026",
     "dag_header": "SØNDAG 13",
     "tidspunkt": "NATT",
-    "periode": "0",
+    "periode": "4",
     "energi": "0",
-    "periode_num": 0.0,
+    "periode_num": 4.0,
     "energi_num": 0.0,
     "is_good": false
   }
