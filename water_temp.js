@@ -1,1 +1,1 @@
-window.WATER_TEMP_DATA = { temp: 6.5 };
+window.WATER_TEMP_DATA = { temp: 7.3 };
