@@ -7,7 +7,7 @@ window.WEATHER_LONGTERM_DATA = {
   "19.12.2026": {
     "AM": "🌧️",
     "PM": "🌧️",
-    "NATT": "🌧️"
+    "NATT": "🌤️"
   },
   "20.12.2026": {
     "AM": "🌧️",
