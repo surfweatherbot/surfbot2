@@ -1,16 +1,6 @@
 window.SURF_DATA = {
-  "12 AM": {
-    "energi": "35",
-    "periode": "7",
-    "is_good": false
-  },
-  "1 AM": {
-    "energi": "35",
-    "periode": "7",
-    "is_good": false
-  },
   "2 AM": {
-    "energi": "34",
+    "energi": "44",
     "periode": "7",
     "is_good": false
   },
@@ -30,22 +20,22 @@ window.SURF_DATA = {
     "is_good": false
   },
   "6 AM": {
-    "energi": "41",
+    "energi": "44",
     "periode": "5",
     "is_good": false
   },
   "7 AM": {
-    "energi": "41",
+    "energi": "44",
     "periode": "5",
     "is_good": false
   },
   "8 AM": {
-    "energi": "51",
+    "energi": "42",
     "periode": "5",
     "is_good": false
   },
   "9 AM": {
-    "energi": "56",
+    "energi": "53",
     "periode": "5",
     "is_good": false
   },
@@ -60,37 +50,37 @@ window.SURF_DATA = {
     "is_good": false
   },
   "12 PM": {
-    "energi": "113",
-    "periode": "7",
-    "is_good": true
+    "energi": "64",
+    "periode": "5",
+    "is_good": false
   },
   "1 PM": {
-    "energi": "113",
-    "periode": "7",
-    "is_good": true
+    "energi": "64",
+    "periode": "5",
+    "is_good": false
   },
   "2 PM": {
-    "energi": "105",
-    "periode": "7",
+    "energi": "90",
+    "periode": "5",
     "is_good": false
   },
   "3 PM": {
-    "energi": "171",
+    "energi": "148",
     "periode": "6",
     "is_good": true
   },
   "4 PM": {
-    "energi": "171",
+    "energi": "202",
     "periode": "6",
     "is_good": true
   },
   "5 PM": {
-    "energi": "244",
-    "periode": "6",
-    "is_good": true
+    "energi": "38",
+    "periode": "7",
+    "is_good": false
   },
   "6 PM": {
-    "energi": "42",
+    "energi": "43",
     "periode": "7",
     "is_good": false
   },
@@ -105,17 +95,17 @@ window.SURF_DATA = {
     "is_good": false
   },
   "9 PM": {
-    "energi": "620",
+    "energi": "705",
     "periode": "7",
     "is_good": true
   },
   "10 PM": {
-    "energi": "620",
+    "energi": "705",
     "periode": "7",
     "is_good": true
   },
   "11 PM": {
-    "energi": "604",
+    "energi": "687",
     "periode": "7",
     "is_good": true
   }
