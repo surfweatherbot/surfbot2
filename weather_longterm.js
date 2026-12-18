@@ -16,8 +16,8 @@ window.WEATHER_LONGTERM_DATA = {
   },
   "22.12.2026": {
     "AM": "☁️",
-    "PM": "☁️",
-    "NATT": "☁️"
+    "PM": "🌧️",
+    "NATT": "🌧️"
   },
   "23.12.2026": {
     "AM": "☁️",
@@ -27,6 +27,6 @@ window.WEATHER_LONGTERM_DATA = {
   "24.12.2026": {
     "AM": "☁️",
     "PM": "☁️",
-    "NATT": "⛅"
+    "NATT": "🌤️"
   }
 };
