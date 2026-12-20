@@ -4,115 +4,85 @@ window.WEATHER_DATA = {
     "sunset": "15:23"
   },
   "hourly": {
-    "2 AM": {
-      "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 7,
-      "vind_retning": 265
-    },
-    "3 AM": {
-      "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 7,
-      "vind_retning": 259
-    },
-    "4 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 8,
-      "vind_retning": 251
-    },
-    "5 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 9,
-      "vind_retning": 255
-    },
-    "6 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 8,
-      "vind_retning": 264
-    },
-    "7 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 7,
-      "vind_retning": 266
-    },
     "8 AM": {
       "emoji": "\ud83c\udf27\ufe0f",
       "vind": 7,
-      "vind_retning": 268
+      "vind_retning": 273
     },
     "9 AM": {
       "emoji": "\ud83c\udf27\ufe0f",
       "vind": 6,
-      "vind_retning": 272
+      "vind_retning": 289
     },
     "10 AM": {
       "emoji": "\ud83c\udf27\ufe0f",
       "vind": 6,
-      "vind_retning": 278
+      "vind_retning": 293
     },
     "11 AM": {
       "emoji": "\ud83c\udf27\ufe0f",
       "vind": 6,
-      "vind_retning": 287
+      "vind_retning": 290
     },
     "12 PM": {
-      "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 6,
-      "vind_retning": 293
+      "emoji": "\ud83c\udf27\ufe0f",
+      "vind": 5,
+      "vind_retning": 298
     },
     "1 PM": {
-      "emoji": "\ud83c\udf24\ufe0f",
+      "emoji": "\ud83c\udf27\ufe0f",
       "vind": 5,
-      "vind_retning": 292
+      "vind_retning": 289
     },
     "2 PM": {
       "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 4,
-      "vind_retning": 294
+      "vind": 6,
+      "vind_retning": 291
     },
     "3 PM": {
       "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 4,
-      "vind_retning": 286
+      "vind": 6,
+      "vind_retning": 285
     },
     "4 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 5,
-      "vind_retning": 299
+      "vind": 6,
+      "vind_retning": 290
     },
     "5 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 4,
-      "vind_retning": 294
+      "vind": 5,
+      "vind_retning": 279
     },
     "6 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 3,
-      "vind_retning": 226
+      "vind": 5,
+      "vind_retning": 278
     },
     "7 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 4,
-      "vind_retning": 226
+      "vind": 6,
+      "vind_retning": 273
     },
     "8 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 4,
-      "vind_retning": 236
+      "vind": 6,
+      "vind_retning": 276
     },
     "9 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 4,
-      "vind_retning": 235
+      "vind": 6,
+      "vind_retning": 277
     },
     "10 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 4,
-      "vind_retning": 228
+      "vind": 5,
+      "vind_retning": 277
     },
     "11 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 3,
-      "vind_retning": 213
+      "vind": 4,
+      "vind_retning": 259
     }
   }
 };
