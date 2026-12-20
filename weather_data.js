@@ -4,55 +4,30 @@ window.WEATHER_DATA = {
     "sunset": "15:23"
   },
   "hourly": {
-    "2 PM": {
-      "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 5,
-      "vind_retning": 299
-    },
-    "3 PM": {
-      "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 5,
-      "vind_retning": 286
-    },
-    "4 PM": {
-      "emoji": "\ud83c\udf11",
-      "vind": 5,
-      "vind_retning": 284
-    },
-    "5 PM": {
-      "emoji": "\ud83c\udf11",
-      "vind": 5,
-      "vind_retning": 280
-    },
-    "6 PM": {
-      "emoji": "\ud83c\udf11",
-      "vind": 5,
-      "vind_retning": 273
-    },
     "7 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 4,
-      "vind_retning": 273
+      "vind_retning": 269
     },
     "8 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 3,
-      "vind_retning": 243
+      "vind": 4,
+      "vind_retning": 242
     },
     "9 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 3,
-      "vind_retning": 232
+      "vind": 4,
+      "vind_retning": 236
     },
     "10 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 3,
-      "vind_retning": 241
+      "vind_retning": 227
     },
     "11 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 3,
-      "vind_retning": 205
+      "vind_retning": 226
     }
   }
 };
