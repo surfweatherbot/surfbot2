@@ -4,85 +4,55 @@ window.WEATHER_DATA = {
     "sunset": "15:23"
   },
   "hourly": {
-    "8 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 7,
-      "vind_retning": 273
-    },
-    "9 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 6,
-      "vind_retning": 289
-    },
-    "10 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 6,
-      "vind_retning": 293
-    },
-    "11 AM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 6,
-      "vind_retning": 290
-    },
-    "12 PM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 5,
-      "vind_retning": 298
-    },
-    "1 PM": {
-      "emoji": "\ud83c\udf27\ufe0f",
-      "vind": 5,
-      "vind_retning": 289
-    },
     "2 PM": {
       "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 6,
-      "vind_retning": 291
+      "vind": 5,
+      "vind_retning": 299
     },
     "3 PM": {
       "emoji": "\ud83c\udf24\ufe0f",
-      "vind": 6,
-      "vind_retning": 285
+      "vind": 5,
+      "vind_retning": 286
     },
     "4 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 6,
-      "vind_retning": 290
+      "vind": 5,
+      "vind_retning": 284
     },
     "5 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 5,
-      "vind_retning": 279
+      "vind_retning": 280
     },
     "6 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 5,
-      "vind_retning": 278
+      "vind_retning": 273
     },
     "7 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 6,
+      "vind": 4,
       "vind_retning": 273
     },
     "8 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 6,
-      "vind_retning": 276
+      "vind": 3,
+      "vind_retning": 243
     },
     "9 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 6,
-      "vind_retning": 277
+      "vind": 3,
+      "vind_retning": 232
     },
     "10 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 5,
-      "vind_retning": 277
+      "vind": 3,
+      "vind_retning": 241
     },
     "11 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 4,
-      "vind_retning": 259
+      "vind": 3,
+      "vind_retning": 205
     }
   }
 };
