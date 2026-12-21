@@ -1,34 +1,4 @@
 window.SURF_DATA = {
-  "8 AM": {
-    "energi": "10",
-    "periode": "6",
-    "is_good": false
-  },
-  "9 AM": {
-    "energi": "10",
-    "periode": "6",
-    "is_good": false
-  },
-  "10 AM": {
-    "energi": "6",
-    "periode": "6",
-    "is_good": false
-  },
-  "11 AM": {
-    "energi": "6",
-    "periode": "6",
-    "is_good": false
-  },
-  "12 PM": {
-    "energi": "6",
-    "periode": "6",
-    "is_good": false
-  },
-  "1 PM": {
-    "energi": "6",
-    "periode": "6",
-    "is_good": false
-  },
   "2 PM": {
     "energi": "6",
     "periode": "6",
