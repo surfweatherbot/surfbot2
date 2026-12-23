@@ -1,121 +1,81 @@
 window.SURF_DATA = {
-  "12 AM": {
-    "energi": "44",
-    "periode": "5",
-    "is_good": false
-  },
-  "1 AM": {
-    "energi": "43",
-    "periode": "5",
-    "is_good": false
-  },
-  "2 AM": {
-    "energi": "43",
-    "periode": "5",
-    "is_good": false
-  },
-  "3 AM": {
-    "energi": "43",
-    "periode": "5",
-    "is_good": false
-  },
-  "4 AM": {
-    "energi": "43",
-    "periode": "5",
-    "is_good": false
-  },
-  "5 AM": {
-    "energi": "43",
-    "periode": "5",
-    "is_good": false
-  },
-  "6 AM": {
-    "energi": "52",
-    "periode": "5",
-    "is_good": false
-  },
-  "7 AM": {
-    "energi": "53",
-    "periode": "5",
-    "is_good": false
-  },
   "8 AM": {
-    "energi": "71",
+    "energi": "56",
     "periode": "5",
     "is_good": false
   },
   "9 AM": {
-    "energi": "92",
+    "energi": "73",
     "periode": "5",
     "is_good": false
   },
   "10 AM": {
-    "energi": "102",
+    "energi": "91",
     "periode": "5",
     "is_good": false
   },
   "11 AM": {
-    "energi": "102",
+    "energi": "98",
     "periode": "5",
     "is_good": false
   },
   "12 PM": {
-    "energi": "82",
+    "energi": "126",
     "periode": "6",
-    "is_good": false
+    "is_good": true
   },
   "1 PM": {
-    "energi": "82",
+    "energi": "130",
     "periode": "6",
-    "is_good": false
+    "is_good": true
   },
   "2 PM": {
-    "energi": "74",
+    "energi": "126",
     "periode": "6",
-    "is_good": false
+    "is_good": true
   },
   "3 PM": {
-    "energi": "74",
+    "energi": "126",
     "periode": "6",
-    "is_good": false
+    "is_good": true
   },
   "4 PM": {
-    "energi": "60",
+    "energi": "123",
     "periode": "6",
-    "is_good": false
+    "is_good": true
   },
   "5 PM": {
-    "energi": "60",
+    "energi": "106",
     "periode": "6",
     "is_good": false
   },
   "6 PM": {
-    "energi": "94",
-    "periode": "5",
+    "energi": "101",
+    "periode": "6",
     "is_good": false
   },
   "7 PM": {
-    "energi": "94",
-    "periode": "5",
+    "energi": "86",
+    "periode": "6",
     "is_good": false
   },
   "8 PM": {
-    "energi": "113",
-    "periode": "5",
+    "energi": "100",
+    "periode": "6",
     "is_good": false
   },
   "9 PM": {
-    "energi": "158",
+    "energi": "117",
     "periode": "6",
     "is_good": true
   },
   "10 PM": {
-    "energi": "191",
+    "energi": "139",
     "periode": "6",
     "is_good": true
   },
   "11 PM": {
-    "energi": "191",
+    "energi": "144",
     "periode": "6",
     "is_good": true
   }
