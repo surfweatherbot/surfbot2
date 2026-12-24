@@ -10,9 +10,9 @@ window.WEATHER_LONGTERM_DATA = {
     "NATT": "🌫️"
   },
   "27.12.2026": {
-    "AM": "☀️",
+    "AM": "☁️",
     "PM": "☁️",
-    "NATT": "🌤️"
+    "NATT": "☁️"
   },
   "28.12.2026": {
     "AM": "⛅",
@@ -25,8 +25,8 @@ window.WEATHER_LONGTERM_DATA = {
     "NATT": "⛅"
   },
   "30.12.2026": {
-    "AM": "🌤️",
+    "AM": "⛅",
     "PM": "⛅",
-    "NATT": "🌤️"
+    "NATT": "☁️"
   }
 };
