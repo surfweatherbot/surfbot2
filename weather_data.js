@@ -4,65 +4,35 @@ window.WEATHER_DATA = {
     "sunset": "15:27"
   },
   "hourly": {
-    "1 AM": {
-      "emoji": "\u2601\ufe0f",
-      "vind": 2,
-      "vind_retning": 30
-    },
-    "2 AM": {
-      "emoji": "\u2601\ufe0f",
-      "vind": 1,
-      "vind_retning": 32
-    },
-    "3 AM": {
-      "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 4,
-      "vind_retning": 35
-    },
-    "4 AM": {
-      "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 4,
-      "vind_retning": 48
-    },
-    "5 AM": {
-      "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 5,
-      "vind_retning": 42
-    },
-    "6 AM": {
-      "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 5,
-      "vind_retning": 39
-    },
     "7 AM": {
       "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 5,
-      "vind_retning": 48
+      "vind": 7,
+      "vind_retning": 47
     },
     "8 AM": {
       "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 6,
-      "vind_retning": 41
+      "vind": 7,
+      "vind_retning": 31
     },
     "9 AM": {
       "emoji": "\ud83c\udf2b\ufe0f",
       "vind": 7,
-      "vind_retning": 40
+      "vind_retning": 27
     },
     "10 AM": {
       "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 7,
-      "vind_retning": 24
+      "vind": 9,
+      "vind_retning": 22
     },
     "11 AM": {
       "emoji": "\ud83c\udf2b\ufe0f",
-      "vind": 10,
-      "vind_retning": 16
+      "vind": 11,
+      "vind_retning": 20
     },
     "12 PM": {
       "emoji": "\ud83c\udf2b\ufe0f",
       "vind": 12,
-      "vind_retning": 20
+      "vind_retning": 21
     },
     "1 PM": {
       "emoji": "\ud83c\udf2b\ufe0f",
@@ -82,42 +52,42 @@ window.WEATHER_DATA = {
     "4 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 12,
-      "vind_retning": 26
+      "vind_retning": 25
     },
     "5 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 14,
-      "vind_retning": 25
+      "vind_retning": 23
     },
     "6 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 14,
-      "vind_retning": 24
+      "vind_retning": 23
     },
     "7 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 14,
-      "vind_retning": 23
+      "vind_retning": 22
     },
     "8 PM": {
       "emoji": "\ud83c\udf11",
-      "vind": 14,
+      "vind": 15,
       "vind_retning": 21
     },
     "9 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 15,
-      "vind_retning": 15
+      "vind_retning": 18
     },
     "10 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 15,
-      "vind_retning": 16
+      "vind_retning": 19
     },
     "11 PM": {
       "emoji": "\ud83c\udf11",
       "vind": 14,
-      "vind_retning": 19
+      "vind_retning": 24
     }
   }
 };
