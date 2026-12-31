@@ -1,34 +1,4 @@
 window.SURF_DATA = {
-  "2 AM": {
-    "energi": "141",
-    "periode": "8",
-    "is_good": true
-  },
-  "3 AM": {
-    "energi": "141",
-    "periode": "8",
-    "is_good": true
-  },
-  "4 AM": {
-    "energi": "60",
-    "periode": "8",
-    "is_good": false
-  },
-  "5 AM": {
-    "energi": "60",
-    "periode": "8",
-    "is_good": false
-  },
-  "6 AM": {
-    "energi": "60",
-    "periode": "8",
-    "is_good": false
-  },
-  "7 AM": {
-    "energi": "60",
-    "periode": "8",
-    "is_good": false
-  },
   "8 AM": {
     "energi": "46",
     "periode": "8",
@@ -60,12 +30,12 @@ window.SURF_DATA = {
     "is_good": false
   },
   "2 PM": {
-    "energi": "44",
+    "energi": "37",
     "periode": "7",
     "is_good": false
   },
   "3 PM": {
-    "energi": "36",
+    "energi": "37",
     "periode": "7",
     "is_good": false
   },
@@ -75,38 +45,38 @@ window.SURF_DATA = {
     "is_good": false
   },
   "5 PM": {
-    "energi": "35",
+    "energi": "41",
     "periode": "5",
     "is_good": false
   },
   "6 PM": {
-    "energi": "51",
+    "energi": "53",
     "periode": "5",
     "is_good": false
   },
   "7 PM": {
-    "energi": "65",
+    "energi": "77",
     "periode": "5",
     "is_good": false
   },
   "8 PM": {
-    "energi": "65",
+    "energi": "77",
     "periode": "5",
     "is_good": false
   },
   "9 PM": {
-    "energi": "39",
-    "periode": "6",
+    "energi": "77",
+    "periode": "5",
     "is_good": false
   },
   "10 PM": {
-    "energi": "39",
-    "periode": "6",
+    "energi": "29",
+    "periode": "7",
     "is_good": false
   },
   "11 PM": {
-    "energi": "26",
-    "periode": "6",
+    "energi": "29",
+    "periode": "7",
     "is_good": false
   }
 };
